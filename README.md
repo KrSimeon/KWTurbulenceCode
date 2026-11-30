@@ -1,6 +1,7 @@
 This repository contains the code for plotting and data analysis for the paper:
 
-Kelvin Wave Induced Shear-Instabilities and Implications for Ozone Across the Tropical Tropopause
+Turbulence Occurrence Above the Tropical Tropopause:
+Role of Kelvin Waves and Impact on Ozone
 
 Simeon Kraus, Daniel Kunkel, Peter Hoor (2026). , doi: in preparation 
 
@@ -47,6 +48,6 @@ pip install -r requirements.txt
 
 If you use this code or data in your research, please cite this repository:
 
-DOI: [10.5281/zenodo.24460549](https://doi.org/10.5281/zenodo.24460549).
+DOI: [10.5281/zenodo.24460548](https://doi.org/10.5281/zenodo.24460548).
 
 **Contact:** [sikraus@uni-mainz.de](mailto:sikraus@uni-mainz.de)
